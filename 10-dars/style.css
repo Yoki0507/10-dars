@@ -1,0 +1,90 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body{
+  font-family: Arial, sans-serif;
+  background-color: #000;
+  color: white;
+}
+
+.bosh{
+  background: #111;
+  padding: 15px 30px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo{
+  font-weight: bold;
+  color: #f7b500;
+}
+
+.spanlar span{
+  margin: 10px;
+  color: white;
+  text-decoration: none;
+}
+
+.kottadiv{
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.til{
+  font-size: 14px;
+}
+
+.PLAY{
+  background: #f7b500;
+  border: none;
+  padding: 8px 16px;
+  font-weight: bold;
+}
+
+.gggg{
+  background-image: url('https://cdn1.epicgames.com/spt-assets/53ec4985296b4facbe3a8d8d019afba9/pubg-battlegrounds-19vwb.jpg');
+  background-size: cover;
+  background-position: center;
+  height: 797px;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+}
+
+.buttonlar{
+  margin-bottom: 20px;
+}
+
+.ff{
+  padding: 10px 20px;
+  font-weight: bold;
+  border: none;
+  margin: 0 5px;
+}
+
+.pc{
+  background: #f7b500;
+  color: black;
+}
+
+.console{
+  background: black;
+  color: white;
+}
+
+.oynash{
+  background-color: rgba(255, 191, 0, 0.8);
+  color: white;
+  padding: 20px 40px;
+  font-size: 24px;
+  font-weight: bold;
+  text-align: center;
+}
